@@ -1,406 +1,416 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tales of Mala — Traditional Homestay in Mala, Kerala</title>
-    <meta name="description" content="Experience authentic Kerala living at Tales of Mala. Traditional homestay with home-cooked cuisine, nature walks, and warm hospitality in Mala village.">
-    <meta property="og:title" content="Tales of Mala — Traditional Homestay in Mala, Kerala">
-    <meta property="og:description" content="Experience authentic Kerala living at Tales of Mala. Traditional homestay with home-cooked cuisine, nature walks, and warm hospitality.">
-    <meta property="og:image" content="Mala (5).jpeg">
-    <link rel="icon" type="image/jpeg" href="logo.jpeg">
-    <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tales of Mala — Traditional Homestay in Mala, Kerala</title>
+<meta name="description" content="A traditional homestay beside the paddy fields of Mala, Kerala. Village walks, heritage trails around Muziris, a five-course family banquet and evenings by the Periyar.">
+<meta name="theme-color" content="#0B3D2E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tales of Mala — Traditional Homestay in Mala, Kerala">
+<meta property="og:description" content="Village walks, heritage trails, traditional Kerala cuisine and peaceful riverside experiences.">
+<meta property="og:image" content="https://www.talesofmala.com/assets/img/share.jpg">
+<link rel="icon" type="image/png" href="assets/img/logo.png">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/cormorant-garamond-latin-wght-normal.woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
 </head>
 <body>
-    <!-- Navigation -->
-    <header>
-        <nav class="navbar" role="navigation" aria-label="Main navigation">
-            <div class="nav-container">
-                <div class="logo">
-                    <img src="logo.jpeg" alt="Tales of Mala Logo" class="logo-img">
-                    <span class="logo-text">Tales of Mala</span>
-                </div>
-                <ul class="nav-menu">
-                    <li><a href="#home" class="nav-link">Home</a></li>
-                    <li><a href="#about" class="nav-link">About</a></li>
-                    <li><a href="#features" class="nav-link">Features</a></li>
-                    <li><a href="#amenities" class="nav-link">Amenities</a></li>
-                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
-                    <li><a href="#places" class="nav-link">Places to Visit</a></li>
-                    <li><a href="#contact" class="nav-link">Contact</a></li>
-                    <li><a href="#contact" class="nav-link book-nav">Book</a></li>
-                </ul>
-                <div class="hamburger" aria-label="Toggle menu">
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                </div>
-            </div>
-        </nav>
-    </header>
+<a class="skip" href="#about">Skip to content</a>
 
-    <main>
-        <!-- Hero Section -->
-        <section id="home" class="hero" aria-label="Welcome to Tales of Mala">
-            <div class="hero-overlay"></div>
-            <div class="hero-content">
-                <p class="hero-welcome">Welcome to</p>
-                <h1 class="hero-title">Tales of Mala</h1>
-                <div class="hero-buttons">
-                    <a href="#contact" class="cta-button primary">Book Now</a>
-                    <a href="#gallery" class="cta-button secondary">View Gallery</a>
-                </div>
-            </div>
-        </section>
+<header class="top" id="top">
+  <button class="menu-btn" popovertarget="menu"><i aria-hidden="true"></i>Menu</button>
+  <nav class="top-links" aria-label="Main">
+    <a href="#amenities">The house</a>
+    <a href="#experiences">Experiences</a>
+    <a href="#lunch">Lunch at Mala</a>
+    <a href="#gallery">Gallery</a>
+  </nav>
+  <a class="brand" href="#home"><img src="assets/img/logo.webp" alt="" width="40" height="40"><span>Tales of Mala</span></a>
+  <a class="btn btn-gold top-book" href="#contact">Book<span class="wide">&nbsp;your stay</span></a>
+</header>
 
-        <!-- About Section -->
-        <section id="about" class="about">
-            <div class="container">
-                <h2 class="section-title">About</h2>
-                <div class="about-content">
-                    <div class="about-text">
-                        <p>I am Mariyamma Vakkachen, and it is my pleasure to welcome you to Mala—a small, peaceful village where our home rests beside lush green fields. My late husband, Vakkachen, was a passionate planter who cultivated pepper, mangosteen, nutmeg, and many other exotic trees across our property. His love for nature has shaped the serene surroundings you see today.</p>
-                        
-                        <p>I now continue to care for this home, preparing traditional Kerala dishes and offering guests an experience rooted in nature, simplicity, and warmth. I hope your stay here brings you peace and beautiful memories.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+<nav id="menu" class="menu" popover aria-label="All sections">
+  <button class="menu-close" popovertarget="menu" popovertargetaction="hide">Close</button>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#amenities">The house</a></li>
+    <li><a href="#experiences">Experiences</a></li>
+    <li><a href="#lunch">Lunch at Mala</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#places">Places to visit</a></li>
+    <li><a href="#contact">Contact and booking</a></li>
+  </ul>
+</nav>
 
-        <!-- Features Section -->
-        <section id="features" class="features">
-            <div class="container">
-                <h2 class="section-title">In-House Activities</h2>
-                <div class="features-grid">
-                    <div class="feature-card">
-                        <div class="feature-icon" aria-hidden="true">
-                            <img src="bird.png" alt="Bird Watching" class="feature-icon-img">
-                        </div>
-                        <h3>Bird Watching</h3>
-                        <p>Spot local birds across our property; ideal early morning activity.</p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-icon" aria-hidden="true">
-                            <img src="trail.png" alt="Nature Walk" class="feature-icon-img">
-                        </div>
-                        <h3>Nature Walk</h3>
-                        <p>A brisk walk through our property to experience nutmeg, pepper, and plantain cultivation.</p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-icon" aria-hidden="true">
-                            <img src="cook.png" alt="Cooking Session" class="feature-icon-img">
-                        </div>
-                        <h3>Cooking Session</h3>
-                        <p>Hands-on session to learn a traditional Kerala dish with Mariyamma.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+<main>
 
-        <!-- Location Distances -->
-        <section class="location-distances">
-            <div class="container">
-                <h2 class="section-title">Location & Distances</h2>
-                <div class="distances-grid">
-                    <div class="distance-item">
-                        <span class="distance-icon">✈️</span>
-                        <div class="distance-info">
-                            <h4>Cochin Airport</h4>
-                            <p class="distance">24 KM</p>
-                        </div>
-                    </div>
-                    <div class="distance-item">
-                        <span class="distance-icon">🚂</span>
-                        <div class="distance-info">
-                            <h4>Aluva Railway</h4>
-                            <p class="distance">57 KM</p>
-                        </div>
-                    </div>
-                    <div class="distance-item">
-                        <span class="distance-icon">🛣️</span>
-                        <div class="distance-info">
-                            <h4>Chalakudy (NH 544)</h4>
-                            <p class="distance">14 KM</p>
-                        </div>
-                    </div>
-                    <div class="distance-item">
-                        <span class="distance-icon">🏛️</span>
-                        <div class="distance-info">
-                            <h4>Fort Kochi</h4>
-                            <p class="distance">43 KM</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+<!-- Hero: the title sits between the photo and a cut-out of its trees -->
+<section id="home" class="hero">
+  <div class="stage">
+    <picture>
+      <source type="image/avif" srcset="assets/img/hero-m.avif 1000w, assets/img/hero.avif 1500w" sizes="max(100vw, 150vh)">
+      <img src="assets/img/hero.webp" srcset="assets/img/hero-m.webp 1000w, assets/img/hero.webp 1500w" sizes="max(100vw, 150vh)" width="1500" height="1000" fetchpriority="high" alt="The paddy field beside the house, ringed by coconut palms, with hills beyond">
+    </picture>
+  </div>
+  <h1><span><b>Tales of</b> <b>Mala</b></span></h1>
+  <div class="stage stage-trees" aria-hidden="true">
+    <picture>
+      <source type="image/avif" srcset="assets/img/hero-trees-m.avif 1000w, assets/img/hero-trees.avif 1500w" sizes="max(100vw, 150vh)">
+      <img src="assets/img/hero-trees.webp" srcset="assets/img/hero-trees-m.webp 1000w, assets/img/hero-trees.webp 1500w" sizes="max(100vw, 150vh)" width="1500" height="600" fetchpriority="high" alt="">
+    </picture>
+  </div>
+  <div class="hero-foot wrap">
+    <p>Discover the charm of Mala through village walks, heritage trails, traditional Kerala cuisine and peaceful riverside experiences.</p>
+    <div class="btns">
+      <a class="btn btn-gold" href="#contact">Book your stay</a>
+      <a class="btn btn-line" href="#experiences">See the experiences</a>
+    </div>
+  </div>
+</section>
 
-        <!-- Amenities Section -->
-        <section id="amenities" class="amenities">
-            <div class="container">
-                <h2 class="section-title">Traditional Homestay</h2>
-                <p class="section-subtitle">Experience authentic Kerala living in our traditional house with modern amenities</p>
-                <div class="amenities-grid">
-                    <div class="amenity-card">
-                        <div class="amenity-icon">
-                            <img src="plate.png" alt="Traditional Kerala Cuisine" class="amenity-icon-img">
-                        </div>
-                        <h3>Traditional Kerala Cuisine</h3>
-                        <p>Home-cooked traditional Kerala dishes prepared with love by Mariyamma and her maid.</p>
-                    </div>
-                    <div class="amenity-card">
-                        <div class="amenity-icon">
-                            <img src="leaves.png" alt="Nature's Bounty" class="amenity-icon-img">
-                        </div>
-                        <h3>Nature's Bounty</h3>
-                        <p>Surrounded by exotic trees including pepper, mangosteen, nutmeg, and other spices.</p>
-                    </div>
-                    <div class="amenity-card">
-                        <div class="amenity-icon">
-                            <img src="sun.png" alt="Serene Environment" class="amenity-icon-img">
-                        </div>
-                        <h3>Serene Environment</h3>
-                        <p>Peaceful location on the banks of a field, perfect for relaxation and rejuvenation.</p>
-                    </div>
-                    <div class="amenity-card">
-                        <div class="amenity-icon">
-                            <img src="bed.png" alt="Comfortable Rooms" class="amenity-icon-img">
-                        </div>
-                        <h3>Comfortable Rooms & Modern Amenities</h3>
-                        <p>Cozy rooms with clean linens, hot water, fans/AC, Wi-Fi, and private bathrooms.</p>
-                    </div>
-                    <div class="amenity-card">
-                        <div class="amenity-icon">
-                            <img src="parking.png" alt="Free Parking" class="amenity-icon-img">
-                        </div>
-                        <h3>Free Parking</h3>
-                        <p>Convenient parking available on-site for your vehicle.</p>
-                    </div>
-                    <div class="amenity-card">
-                        <div class="amenity-icon">
-                            <img src="car.png" alt="Pickup Service" class="amenity-icon-img">
-                        </div>
-                        <h3>Pickup Service</h3>
-                        <p>Airport and railway station pickup available on request.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+<section id="about" class="about wrap">
+  <p class="fill"><span>I am Mariyamma Vakkachen, and it is my pleasure to welcome you to Mala—a small, peaceful village where our home rests beside lush green fields.</span></p>
+  <figure class="about-img zoom"><img src="assets/img/n-veranda.webp" srcset="assets/img/n-veranda-s.webp 560w, assets/img/n-veranda.webp 1021w" sizes="(min-width:900px) 50vw, 92vw" width="1021" height="1362" loading="lazy" alt="The veranda and creeper-hung balcony in evening light"></figure>
+  <div class="about-text rise">
+    <p>My late husband, Vakkachen, was a passionate planter who cultivated pepper, mangosteen, nutmeg, and many other exotic trees across our property. His love for nature has shaped the serene surroundings you see today.</p>
+    <p>I now continue to care for this home, preparing traditional Kerala dishes and offering guests an experience rooted in nature, simplicity, and warmth. I hope your stay here brings you peace and beautiful memories.</p>
+  </div>
+</section>
 
-        <!-- Gallery Section -->
-        <section id="gallery" class="gallery">
-            <div class="container">
-                <h2 class="section-title">Gallery</h2>
-                <div class="gallery-grid">
-                    <div class="gallery-item">
-                        <img src="1080 x1080-1.jpg" alt="Tales of Mala - Gallery image 1" class="gallery-img">
-                    </div>
-                    <div class="gallery-item">
-                        <img src="1080 x1080-2.jpg" alt="Tales of Mala - Gallery image 2" class="gallery-img">
-                    </div>
-                    <div class="gallery-item">
-                        <img src="1080 x1080-3.jpg" alt="Tales of Mala - Gallery image 3" class="gallery-img">
-                    </div>
-                    <div class="gallery-item">
-                        <img src="1080 x1080-4.jpg" alt="Tales of Mala - Gallery image 4" class="gallery-img">
-                    </div>
-                    <div class="gallery-item">
-                        <img src="1080 x1080-7.jpg" alt="Tales of Mala - Gallery image 7" class="gallery-img">
-                    </div>
-                    <div class="gallery-item">
-                        <img src="1080 x1080-8.jpg" alt="Tales of Mala - Gallery image 8" class="gallery-img">
-                    </div>
-                    <div class="gallery-item">
-                        <img src="1080 x1080-9.jpg" alt="Tales of Mala - Gallery image 9" class="gallery-img">
-                    </div>
-                    <div class="gallery-item">
-                        <img src="1080 x1080-10.jpg" alt="Tales of Mala - Gallery image 10" class="gallery-img">
-                    </div>
-                    <div class="gallery-item">
-                        <img src="1080 x1080-11.jpg" alt="Tales of Mala - Gallery image 11" class="gallery-img">
-                    </div>
-                    <div class="gallery-item">
-                        <img src="1080 x1080-12.jpg" alt="Tales of Mala - Gallery image 12" class="gallery-img">
-                    </div>
-                    <div class="gallery-item">
-                        <img src="1080 x1080-13.jpg" alt="Tales of Mala - Gallery image 13" class="gallery-img">
-                    </div>
-                </div>
-            </div>
-        </section>
+<section id="amenities" class="stay">
+  <svg class="thread" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M1440 40C1300 10 1130 60 1190 170S1360 260 1350 170 1230 90 1210 210 1330 330 1440 290"/></svg>
+  <div class="wrap stay-grid">
+    <div class="slides" data-carousel>
+      <div class="track" tabindex="0" role="region" aria-label="Photos of the house">
+        <img src="assets/img/n-living.webp" srcset="assets/img/n-living-s.webp 560w, assets/img/n-living.webp 1200w" sizes="(min-width:900px) 46vw, 92vw" width="1200" height="1600" loading="lazy" alt="Living room with patterned sofas, opening through an arch to the dining room">
+        <img src="assets/img/n-bedroom-blue.webp" srcset="assets/img/n-bedroom-blue-s.webp 560w, assets/img/n-bedroom-blue.webp 1200w" sizes="(min-width:900px) 46vw, 92vw" width="1200" height="1600" loading="lazy" alt="Bedroom with a double bed, blue cushions and a dressing table">
+        <img src="assets/img/n-bedroom-white.webp" srcset="assets/img/n-bedroom-white-s.webp 560w, assets/img/n-bedroom-white.webp 1200w" sizes="(min-width:900px) 46vw, 92vw" width="1200" height="1600" loading="lazy" alt="Bedroom with white curtains, a double bed and a writing desk">
+        <img src="assets/img/n-dining.webp" srcset="assets/img/n-dining-s.webp 560w, assets/img/n-dining.webp 1200w" sizes="(min-width:900px) 46vw, 92vw" width="1200" height="1600" loading="lazy" alt="Long dining table with a teal runner, doors open to the garden">
+        <img src="assets/img/n-balcony-view.webp" srcset="assets/img/n-balcony-view-s.webp 560w, assets/img/n-balcony-view.webp 1200w" sizes="(min-width:900px) 46vw, 92vw" width="1200" height="1600" loading="lazy" alt="View over the garden and gate to the green fields">
+        <img src="assets/img/living-arch.webp" srcset="assets/img/living-arch-s.webp 560w, assets/img/living-arch.webp 1000w" sizes="(min-width:900px) 46vw, 92vw" width="1000" height="1500" loading="lazy" alt="Living room seen through a dark timber arch">
+        <img src="assets/img/bedroom-twin.webp" srcset="assets/img/bedroom-twin-s.webp 560w, assets/img/bedroom-twin.webp 1200w" sizes="(min-width:900px) 70vw, 120vw" width="1200" height="907" loading="lazy" alt="Bedroom with a dressing table and a double bed">
+        <img src="assets/img/dining-doors.webp" srcset="assets/img/dining-doors-s.webp 560w, assets/img/dining-doors.webp 921w" sizes="(min-width:900px) 46vw, 92vw" width="921" height="1381" loading="lazy" alt="Dining room framed by open timber doors">
+        <img src="assets/img/living-room.webp" srcset="assets/img/living-room-s.webp 560w, assets/img/living-room.webp 1000w" sizes="(min-width:900px) 46vw, 92vw" width="1000" height="1500" loading="lazy" alt="Sofas in the bright living room">
+        <img src="assets/img/front.webp" srcset="assets/img/front-s.webp 560w, assets/img/front.webp 1000w" sizes="(min-width:900px) 46vw, 92vw" width="1000" height="1500" loading="lazy" alt="Front of the house with its tiled porch">
+      </div>
+      <div class="ctrl"><button data-dir="-1" aria-label="Previous photo">←</button><span data-count>1 / 10</span><button data-dir="1" aria-label="Next photo">→</button></div>
+    </div>
+    <h2 class="stay-title">Traditional<br><em>Homestay</em></h2>
+    <div class="stay-body">
+      <p class="lead">Experience authentic Kerala living in our traditional house with modern amenities.</p>
+      <ul class="amen">
+        <li><img src="assets/img/i-plate.webp" alt="" width="44" height="44" loading="lazy"><div><h3>Traditional Kerala cuisine</h3><p>Home-cooked traditional Kerala dishes prepared with love by Mariyamma and her maid.</p></div></li>
+        <li><img src="assets/img/i-leaves.webp" alt="" width="44" height="44" loading="lazy"><div><h3>Nature’s bounty</h3><p>Surrounded by exotic trees including pepper, mangosteen, nutmeg, and other spices.</p></div></li>
+        <li><img src="assets/img/i-sun.webp" alt="" width="44" height="44" loading="lazy"><div><h3>Serene environment</h3><p>Peaceful location on the banks of a field, perfect for relaxation and rejuvenation.</p></div></li>
+        <li><img src="assets/img/i-bed.webp" alt="" width="44" height="44" loading="lazy"><div><h3>Comfortable rooms</h3><p>Cozy rooms with clean linens, hot water, fans/AC, Wi-Fi, and private bathrooms.</p></div></li>
+        <li><img src="assets/img/i-parking.webp" alt="" width="44" height="44" loading="lazy"><div><h3>Free parking</h3><p>Convenient parking available on-site for your vehicle.</p></div></li>
+        <li><img src="assets/img/i-car.webp" alt="" width="44" height="44" loading="lazy"><div><h3>Pickup service</h3><p>Airport and railway station pickup available on request.</p></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
 
-        <!-- Places to Visit Section -->
-        <section id="places" class="places">
-            <div class="container">
-                <h2 class="section-title">Places to Visit</h2>
-                <div class="places-grid">
-                    <div class="place-card">
-                        <h3>Kottappuram Fort</h3>
-                        <p>Built by Portuguese in 1523 CE, also known as Cranganore Fort or Kodungallur Fort. The existing remains were the contribution of Portuguese and Dutch.</p>
-                    </div>
-                    <div class="place-card">
-                        <h3>Kottapuram Market</h3>
-                        <p>It is one of Kerala's oldest marketplaces. It is a replica of a rural market and would wake up at 3am and shut down at 3pm. If you observe keenly, you will see traces of Dutch and Portuguese influences.</p>
-                    </div>
-                    <div class="place-card place-image">
-                        <img src="Synagogue.jpeg" alt="Jewish Synagogue" class="place-img">
-                        <h3>Jewish Synagogue and Cemetery</h3>
-                        <p>It was built in 1930 by the Malabar Jews and is a standing example of the syncretic religious history of Kerala. The synagogue comes with a cemetery.</p>
-                    </div>
-                    <div class="place-card">
-                        <h3>Cheraman Juma Masjid</h3>
-                        <p>It is the first mosque built in India during 629 AD. The mosque is known for an ancient lamp that is said to have been burning since its construction.</p>
-                    </div>
-                    <div class="place-card">
-                        <h3>Dutch Bungalow at Thiruvanchikulam</h3>
-                        <p>This beautiful canal house called the Dutch Bungalow, situated on the Connolly Canal banks near the Thiruvanchikulam Temple, is a clear example of Dutch architectural influence.</p>
-                    </div>
-                    <div class="place-card">
-                        <h3>Parur Synagogue</h3>
-                        <p>Located on Jewish Street in North Paravur, it is the largest and most complete of the Jewish synagogues in Kerala.</p>
-                    </div>
-                    <div class="place-card">
-                        <h3>Azhikode Marthoma Church</h3>
-                        <p>Saint Thomas the Apostle of Christ arrived in Kodungallur on 21st November. This church is the first of the seven churches Saint Thomas established in Kerala.</p>
-                    </div>
-                    <div class="place-card">
-                        <h3>Gothuruth — The Isles of Chavittunadakam</h3>
-                        <p>Chavittunadakam is a Latin Christian dance-drama rooted in Gothuruth — visually similar to European opera and historically supported by European missionaries.</p>
-                    </div>
-                    <div class="place-card">
-                        <h3>Paliam Palace and Nalukettu</h3>
-                        <p>Paliam Palace and Nalukettu are the traditional residences of the Paliath Achans. The architectural style is a hybrid of Kerala and Dutch influence.</p>
-                    </div>
-                    <div class="place-card">
-                        <h3>Chendamangalam Synagogue</h3>
-                        <p>It is one of the oldest synagogues in the Commonwealth. It is established around 1100 CE.</p>
-                    </div>
-                    <div class="place-card">
-                        <h3>Kottayil Kovillagom Holy Cross Church</h3>
-                        <p>Established by Jesuit priests in 1577 CE. It is believed Saint Francis Xavier lived in the old church building.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+<!-- Itinerary (text from assets/docs/tales-of-mala-itinerary.pdf) -->
+<section id="experiences" class="exp" data-carousel>
+  <div class="wrap exp-head">
+    <h2>The Tales of Mala <em>itinerary</em></h2>
+    <div>
+      <p>Explore the experiences offered at Tales of Mala, from the old coconut oil mills and the historic Muziris region to traditional homes, fishing villages and the natural beauty of Athirappilly and Vazhachal.</p>
+      <p>Read our complete itinerary below to discover the places, stories and local experiences that make a stay at Tales of Mala special.</p>
+    </div>
+  </div>
+  <div class="track cards" tabindex="0" role="region" aria-label="Itinerary, nine experiences">
+    <article>
+      <img src="assets/img/x-kavanadu.webp" width="424" height="402" loading="lazy" alt="Watercolour of a path beside paddy fields with a peacock">
+      <h3><span>1</span>In and around Kavanadu</h3>
+      <p>Kavanadu is the little village where Tales of Mala is nestled, surrounded by greenery, fields and the peaceful rhythm of rural Kerala.</p>
+      <p>The village is at its most beautiful in the early morning. Take a gentle walk through Kavanadu and you’ll find yourself closer to the roots of village life, where nature is your best companion.</p>
+      <p>Walk along the quiet village paths, enjoy the untouched greenery, and if you’re lucky, you might even spot a peacock along the way! A simple morning walk, but a lovely way to experience the real, unhurried side of Mala.</p>
+    </article>
+    <article>
+      <img src="assets/img/x-oil-mill.webp" width="430" height="400" loading="lazy" alt="Watercolour of an old coconut oil mill with halved coconuts">
+      <h3><span>2</span>Tuk-tuk ride to the old coconut oil mill</h3>
+      <p>Hop on a tuk-tuk and come along with us to one of the old coconut oil mills around Mala. Coconut has always been an important part of village life here. Traditionally, coconuts were dried into copra and pressed to make coconut oil, with small local mills serving families and farmers from the surrounding villages.</p>
+      <p>These old mills are more than just places where oil was made—they are a little piece of Mala’s rural heritage, showing how closely everyday life was once connected to the coconut tree. The moment you step inside, the warm, irresistible aroma of sun-dried coconuts fills the air, drawing you into the authentic sights, smells and soul of old village life.</p>
+    </article>
+    <article>
+      <img src="assets/img/x-muziris.webp" width="414" height="400" loading="lazy" alt="Watercolour of a church and tiled house beside the backwaters">
+      <h3><span>3</span>Heritage @ Muziris</h3>
+      <p>Mala is an important part of the wider Muziris heritage landscape. The connection to Periyar and the old waterways links Mala naturally with the larger Muziris story—a region shaped by trade, migration and the meeting of different cultures.</p>
+      <p>Mala synagogue and Jewish cemetery are preserved as part of the Muziris Heritage Project, and historical Jewish songs also record the story of the Mala synagogue. While exploring the Muziris region, don’t miss the Chendamangalam Synagogue, Holy Cross Church and Paravur Synagogue—three beautiful places that bring the rich, multicultural history of this part of Kerala to life.</p>
+    </article>
+    <article>
+      <img src="assets/img/x-periyar.webp" width="428" height="390" loading="lazy" alt="Watercolour of a Chinese fishing net and a boat at sunset">
+      <h3><span>4</span>Periyar &amp; you</h3>
+      <p>Mala grew around the waterways connected to the Periyar river.</p>
+      <p>In the evening, head down to the banks of the Periyar River and enjoy the local vibe. Sit at an open-air eatery, watch the Chinese fishing nets, and take a small boat ride along the river.</p>
+      <p>Then sit back by the river with beef stew paired with steamed bread, and warm cinnamon tea—a simple, delicious local experience you shouldn’t miss!</p>
+    </article>
+    <article>
+      <img src="assets/img/x-karingachira.webp" width="430" height="392" loading="lazy" alt="Watercolour of a carved boundary stone and a red Anchal post box">
+      <h3><span>5</span>Meet @ Karingachira</h3>
+      <p>Just a few kilometres from Tales of Mala, Karingachira is a lovely little stop where you get to see a bit of Mala’s history and its quieter side.</p>
+      <p>At the Karingachira Police Chowki, you can see the old Ko.Thi.Kallu boundary stones, which marked the historic boundary between Kochi and Travancore. The area is also believed to have served as a customs and border outpost in the 18th century.</p>
+      <p>The old Travancore Anchal post box here is another interesting reminder of how communication worked in Kerala before Independence.</p>
+      <p>After taking in the history, just walk along the quiet road and enjoy the greenery and peaceful village surroundings. It’s a simple little experience, but one that gives you a feel for the untouched side of Mala.</p>
+    </article>
+    <article>
+      <img src="assets/img/x-fish-molly.webp" width="436" height="402" loading="lazy" alt="Watercolour of Fish Molly in a pan with a stack of appam">
+      <h3><span>6</span>Cook with me</h3>
+      <p>Foreign influences have left a beautiful mark on Kerala’s cuisine, especially the Portuguese influence. Our much-loved Fish Molly (Moilee) is believed to be one such example.</p>
+      <p>As the story goes, Portuguese officials found traditional Kerala fish curries a little too spicy. A local woman, Molly (or Molee), adapted the dish using mild green chillies and creamy coconut milk. And so, the story of Fish Molly was born!</p>
+      <p>Come join us in our kitchen and learn the flavours, little tips and tricks behind making this delicious dish. We’ll pair it with soft, fluffy appam—and then sit down together to enjoy a truly authentic Kerala meal.</p>
+    </article>
+    <article>
+      <img src="assets/img/x-poyya.webp" width="436" height="408" loading="lazy" alt="Watercolour of a tiled-roof Kerala house with a pillared veranda">
+      <h3><span>7</span>Glimpse of Poyya tharavadu</h3>
+      <p>Just a few kilometres from Mala, Poyya is a small, peaceful village where you can still spot some beautiful traditional Kerala homes. These houses reflect the region’s rich mix of local traditions and outside influences shaped by centuries of trade, migration, and cultural exchange.</p>
+      <p>You’ll notice sloping tiled roofs, spacious verandas, wooden pillars, laterite walls and open courtyards, with some older homes following the traditional nalukettu style.</p>
+      <p>Look a little closer and you may also notice Portuguese, Jewish and Christian influences in the architecture—arched openings, larger windows, decorative details and distinctive roof styles.</p>
+    </article>
+    <article>
+      <img src="assets/img/x-krishnankotta.webp" width="438" height="394" loading="lazy" alt="Watercolour of tea and snacks overlooking fishing nets at dusk">
+      <h3><span>8</span>Tea @ Krishnankotta</h3>
+      <p>Krishnankotta is a small fishing village near Mala, where fishing has been a way of life for generations. Walk around and you’ll get a glimpse of the old ways of fishing, the Chinese fishing nets, old cannons and the local fish shop.</p>
+      <p>In the evening, we’ll take you there for a relaxed village experience. We’ll pack tea and an authentic Kerala snack from our home, find a lovely spot overlooking the fishing village, and simply sit back, enjoy the view and watch everyday life unfold around us.</p>
+    </article>
+    <article>
+      <img src="assets/img/x-athirappilly.webp" width="436" height="396" loading="lazy" alt="Watercolour of Athirappilly waterfall framed by forest">
+      <h3><span>9</span>Athirappilly &amp; Vazhachal, a journey into nature</h3>
+      <p>Athirappilly, often called the Niagara of India, is Kerala’s largest waterfall, while Vazhachal is known for its cascading waters and lush Western Ghats forests.</p>
+      <p>This region is a paradise for nature lovers, home to all four hornbill species found in the southern Western Ghats, along with fascinating wildlife such as Asian elephants, Malabar giant squirrels and lion-tailed macaques.</p>
+      <p><a href="https://share.google/VNlSnKWmn9qcBsEOy" target="_blank" rel="noopener">Birdwatching and trekking details</a></p>
+    </article>
+  </div>
+  <div class="wrap exp-foot">
+    <div class="ctrl"><button data-dir="-1" aria-label="Previous experience">←</button><span data-count>1 / 9</span><button data-dir="1" aria-label="Next experience">→</button></div>
+    <p>Activities are available at an additional cost and are subject to availability.</p>
+    <a class="btn btn-dark" href="assets/docs/tales-of-mala-itinerary.pdf" target="_blank" rel="noopener">Open the itinerary (PDF, 4.4 MB)</a>
+  </div>
 
-        <!-- Contact Section -->
-        <section id="contact" class="contact">
-            <div class="container">
-                <h2 class="section-title">Contact & Booking</h2>
-                <div class="contact-content">
-                    <div class="contact-form-section">
-                        <h3>Get in Touch</h3>
-                        <form class="contact-form" action="mailto:talesofmala@gmail.com" method="post" enctype="text/plain">
-                            <div class="form-group">
-                                <input type="text" id="name" name="name" placeholder="Your Name" required>
-                            </div>
-                            <div class="form-group">
-                                <input type="email" id="email" name="email" placeholder="Your Email" required>
-                            </div>
-                            <div class="form-group">
-                                <input type="tel" id="phone" name="phone" placeholder="Your Phone">
-                            </div>
-                            <div class="form-group">
-                                <input type="text" id="dates" name="dates" placeholder="Check-in / Check-out Dates">
-                            </div>
-                            <div class="form-group">
-                                <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
-                            </div>
-                            <button type="submit" class="submit-button">Send Message</button>
-                        </form>
-                    </div>
-                    <div class="contact-info-section">
-                        <div class="contact-card">
-                            <h3>Contact Details</h3>
-                            <div class="contact-details">
-                                <div class="contact-item">
-                                    <span class="contact-icon">📍</span>
-                                    <div>
-                                        <h4>Address</h4>
-                                        <p>Kavanad Road, Mala</p>
-                                    </div>
-                                </div>
-                                <div class="contact-item">
-                                    <span class="contact-icon">📞</span>
-                                    <div>
-                                        <h4>Phone</h4>
-                                        <p>+91 99612 22000</p>
-                                        <p>+91 99469 90012</p>
-                                    </div>
-                                </div>
-                                <div class="contact-item">
-                                    <span class="contact-icon">🌐</span>
-                                    <div>
-                                        <h4>Website</h4>
-                                        <p>www.talesofmala.com</p>
-                                    </div>
-                                </div>
-                            </div>
-                            <a href="#contact" class="book-button">Book Your Stay</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+  <div id="features" class="wrap home-acts">
+    <h2>In-house <em>activities</em></h2>
+    <ul>
+      <li><img src="assets/img/i-bird.webp" alt="" width="56" height="56" loading="lazy"><h3>Bird watching</h3><p>Spot local birds across our property; ideal early morning activity.</p></li>
+      <li><img src="assets/img/i-trail.webp" alt="" width="56" height="56" loading="lazy"><h3>Nature walk</h3><p>A brisk walk through our property to experience nutmeg, pepper, and plantain cultivation.</p></li>
+      <li><img src="assets/img/i-cook.webp" alt="" width="56" height="56" loading="lazy"><h3>Cooking session</h3><p>Hands-on session to learn a traditional Kerala dish with Mariyamma.</p></li>
+    </ul>
+  </div>
+</section>
 
-        <!-- Map Section -->
-        <section class="map-section">
-            <div class="container">
-                <h3 class="map-title">Find us on the map</h3>
-                <div class="map-container">
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3928.8!2d76.2!3d10.1!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTDCsDA2JzAwLjAiTiA3NsKwMTInMDAuMCJF!5e0!3m2!1sen!2sin!4v1234567890" 
-                            width="100%" 
-                            height="450" 
-                            style="border:0;" 
-                            allowfullscreen="" 
-                            loading="lazy" 
-                            referrerpolicy="no-referrer-when-downgrade"
-                            title="Tales of Mala Location Map"
-                            aria-label="Google Maps showing Tales of Mala location"></iframe>
-                </div>
-            </div>
-        </section>
-    </main>
+<!-- Culinary feature (text from assets/docs/lunch-at-mala.pdf) -->
+<section id="lunch" class="lunch">
+  <div class="lunch-hero">
+    <svg class="thread" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M0 170C220 90 420 190 400 420S170 720 170 560 420 380 640 420 1040 740 1440 700"/></svg>
+    <img class="side side-l drift" src="assets/img/lunch-gate.webp" width="560" height="840" loading="lazy" alt="Watercolour of the garden and gate at Tales of Mala">
+    <h2 class="lunch-title">Lunch at <em>Mala</em></h2>
+    <div class="lunch-mid">
+      <img src="assets/img/lunch-table.webp" width="900" height="1200" loading="lazy" alt="The long family dining table, looking out to the garden">
+      <span class="lunch-title" aria-hidden="true">Lunch at <em>Mala</em></span>
+    </div>
+    <img class="side side-r drift" src="assets/img/g-fruit-s.webp" width="560" height="840" loading="lazy" alt="Pomegranates in a carved wooden bowl on the dining table">
+  </div>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h3>Tales of Mala</h3>
-                    <p>Experience authentic Kerala living in our traditional homestay.</p>
-                </div>
-                <div class="footer-section">
-                    <h4>Quick Links</h4>
-                    <ul>
-                        <li><a href="#home">Home</a></li>
-                        <li><a href="#about">About</a></li>
-                        <li><a href="#features">Features</a></li>
-                        <li><a href="#amenities">Amenities</a></li>
-                        <li><a href="#gallery">Gallery</a></li>
-                        <li><a href="#places">Places to Visit</a></li>
-                        <li><a href="#contact">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Contact</h4>
-                    <p>Kavanad Road, Mala</p>
-                    <p>+91 99612 22000</p>
-                    <p>+91 99469 90012</p>
-                    <p>www.talesofmala.com</p>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2025 Tales of Mala. All rights reserved.</p>
-            </div>
+  <div class="wrap lunch-intro">
+    <p class="kicker">A culinary journey through heritage</p>
+    <p class="fill"><span>Step into the culinary heritage of Mala, where family recipes, age-old traditions and cultural influences come together through food.</span></p>
+    <div class="lunch-lead">
+      <p>Discover the stories behind our traditional five-course banquet and the legacy of the Koakkis, the family chefs who once brought these memorable feasts to life. Explore the story of Lunch at Mala in our full culinary feature below.</p>
+      <a class="btn btn-dark" href="assets/docs/lunch-at-mala.pdf" target="_blank" rel="noopener">Open Lunch at Mala (PDF, 1 MB)</a>
+    </div>
+  </div>
+
+  <div class="wrap koakki">
+    <figure class="rise"><img src="assets/img/d-porinju.webp" width="423" height="592" loading="lazy" alt="Painted portrait of Porinju, the family’s Koakki"><figcaption>Porinju, our Koakki, whom we call Inchu</figcaption></figure>
+    <div class="prose">
+      <h3>The last of the Koakkis</h3>
+      <p>In the quiet town of Mala, where memory lingers in flavour and tradition is served with reverence, food is more than sustenance — it is inheritance. Rooted in the historic currents flowing through nearby Kottapuram and the ancient port of Muziris, the culinary story of this region is one of cultural exchange, devotion to craft, and the fading yet unforgettable legacy of the Koakkis.</p>
+      <p><strong>Koakki</strong> — the local head cook or family chef. The word originated from the Portuguese language. They were present until the end of the last century, preparing traditional family recipes handed down through generations — a rich culinary tradition and legacy.</p>
+      <p>In our family, too, we have a Koakki, Porinju — whom we call Inchu. He has his own repertoire of dishes, culinary masterpieces of his own, such as beef chaps (beef chops), pork vindhaloo, caramel custard pudding, and more. These were crafted by blending traditional recipes, local ingredients, and cooking techniques with new ingredients and recipes brought over by the saaipu, or foreigner.</p>
+      <details class="more">
+        <summary>Read the history behind the feast</summary>
+        <p>During the 16th century, Kottapuram (8 kilometres away from Mala) was a major Portuguese fort — Fort Aleza da Sao Tome (1523). It was a key gateway for various cultural exchanges, including Jews, Dutch, Portuguese, English, Arabs, and Chinese, contributing to a rich cultural mix. If you take a walk through the Kottapuram market, you can still see the architectural influences of these various cultures.</p>
+        <p>Gothuruth is an island near Kottapuram and Muziris (13 kilometres away from Mala). Food was supplied to Kottapuram from Gothuruth. The Portuguese introduced wine, chilli, potato, tomato, cashew, guava, pineapple wine, spirit, beef, duck, pork, breads, and baked items to the local people. Thus, Gothuruth significantly altered Kerala’s food landscape with these foreign flavours, and Koakkis became experts in these new dishes.</p>
+        <p>Whether it was a baptism, betrothal, or wedding in our family, it was once fashionable to invite a celebrated Koakki to prepare his signature dishes. Porinju remembers that in earlier times, large paya (a matting used on the floor) was taken on rent, and guests would sit on it. Instead of plates, Tushanila (the tip of a banana leaf) was used. Rice was taken in a Thotti (bin). There were no spoons — coconut shells were used instead. Earthen pots, decorated with coir, served as curry bowls. Over the years, due to the multi-cultural influence in our area, this evolved into a five-course meal.</p>
+        <p>Koakkis have been out of work for a couple of decades now, as the original dish banquets have become nearly obsolete — and not without reason. These dish banquets required at least two full days of meticulous preparation to do justice to the Koakkis’ many signature dishes across the five-course meal. Over time, the buffet system took over as a more practical option for banquets.</p>
+      </details>
+    </div>
+  </div>
+
+  <div class="wrap courses">
+    <h3 class="courses-title">Our banquet menu was elaborately prepared, plated and served in five courses.</h3>
+
+    <details name="course" open>
+      <summary><span>First course</span><small>Chicken soup</small></summary>
+      <div class="course">
+        <dl><div><dt>Chicken soup</dt><dd>Chicken broth is flavoured with vegetables and shallots. It is a go-to remedy for sickness in our family. The trick is to use very tender chicken.</dd></div></dl>
+        <div class="plates"><img src="assets/img/d-soup.webp" width="515" height="515" loading="lazy" alt="Drawing of a bowl of chicken soup"></div>
+      </div>
+    </details>
+    <details name="course">
+      <summary><span>Second course</span><small>Beef ishtu</small></summary>
+      <div class="course">
+        <dl><div><dt>Beef Ishtu (beef stew)</dt><dd>A creamy beef stew cooked with carrots, potatoes, coconut milk and local spices served with bread. Adding macaroni is inevitable, explains Porinju.</dd></div></dl>
+        <div class="plates"><img src="assets/img/d-stew.webp" width="478" height="478" loading="lazy" alt="Drawing of beef stew with bread"></div>
+      </div>
+    </details>
+    <details name="course">
+      <summary><span>Third course</span><small>Cutlet, sallas, crab roast, pork</small></summary>
+      <div class="course">
+        <dl>
+          <p>An array of signature meals and sides, artfully plated.</p>
+          <div><dt>Beef cutlet</dt><dd>A seasoned minced beef and potato patty, crumb fried, served with sliced tomato, cucumber, and Sallas.</dd></div>
+          <div><dt>Sallas (Challas or Sarlas)</dt><dd>A pickled onion and green chilly salad tossed in creamy coconut milk, distinct from Western style salad or yoghurt-based raitas.</dd></div>
+          <div><dt>Crab roast</dt><dd>Seafood in our area is exemplary. Eating crab neatly is an art. This crab roast preparation is an heirloom recipe.</dd></div>
+          <div><dt>Pork</dt><dd>Slivers of meat marinated with garlic, ginger, chilli, pepper or mustard or vinegar. It is then slow roasted and served in a very thick reduction with Musaadath on the side. My mom says accompanying Musaadath with pork helps in digestion. Portuguese developed the unique style of marinating to preserve and enhance its flavour.</dd></div>
+          <div><dt>On the side</dt><dd>Steamed beetroot slices, sprinkled with salt and crushed pepper, which played the role of palate cleanser.</dd><dd>Steamed and lightly pan-fried whole ladies’ finger, sprinkled with salt and crushed pepper. The trick was to steam ladies’ finger over the pot in which the meat was cooking. Then gently fry it in the fat coming from the meat.</dd></div>
+        </dl>
+        <div class="plates four">
+          <img src="assets/img/d-cutlet.webp" width="447" height="446" loading="lazy" alt="Drawing of beef cutlets with salad">
+          <img src="assets/img/d-sallas.webp" width="251" height="251" loading="lazy" alt="Drawing of a bowl of sallas">
+          <img src="assets/img/d-crab.webp" width="365" height="365" loading="lazy" alt="Drawing of crab roast">
+          <img src="assets/img/d-pork.webp" width="398" height="398" loading="lazy" alt="Drawing of slow-roasted pork">
         </div>
-    </footer>
+      </div>
+    </details>
+    <details name="course">
+      <summary><span>Fourth course</span><small>Matta rice and curries</small></summary>
+      <div class="course">
+        <dl>
+          <p>Traditional local fare of red Matta rice, with various curries.</p>
+          <div><dt>Chicken roast</dt><dd>This is our grandmother’s recipe. Even the fifth generation is devouring it. The secret ingredient in it is fried potato and onion, which is used for garnishing.</dd></div>
+          <div><dt>Mean Pattichathu</dt><dd>A fiery, tart red fish curry, cooked (the previous night) with red chilli, shallots, ginger, garlic, curry leaves, and kokum. Locally caught bass or red snapper, prepared in a well-seasoned, age-old clay pot is the trick.</dd></div>
+          <div><dt>Cabbage Olath</dt><dd>Cabbage sautéed with coconut, shallots, green chilli, mustard and curry leaves. One could see the art of chopping cabbage finely with hands. The finer and more uniform the cabbage pieces are, the tastier… says my mom.</dd></div>
+          <div><dt>Moru Charu</dt><dd>This traditional South Indian yoghurt-based dish holds a nuanced history involving the Portuguese, who introduced key ingredients like red chillies to India in the 16th century, although the core yoghurt-based curry existed beforehand.</dd></div>
+          <div><dt>Pickle</dt><dd>Portuguese influence significantly transformed our pickling by introducing Chorukka (vinegar), which enhanced preservation for long sea voyages and added a distinct tangy flavour to our local Achar (pickle) traditions.</dd></div>
+        </dl>
+        <div class="plates"><img src="assets/img/d-rice.webp" width="640" height="640" loading="lazy" alt="Painting of Matta rice, fish curry, chicken roast and sides on a table"></div>
+      </div>
+    </details>
+    <details name="course">
+      <summary><span>Fifth course</span><small>Caramel custard, mango, banana jam</small></summary>
+      <div class="course">
+        <dl>
+          <div><dt>Caramel custard, pudding or pudd</dt><dd>It has deep roots in Portuguese culinary history, from 16th century recipes that heavily featured egg yolks and milk. Earlier this legendary pudding was flavoured with homegrown nutmeg powder in our families. It is all about precision in the steaming.</dd></div>
+          <div><dt>Stewed mango</dt><dd>I still remember there was a huge Chandrakaran (a type of mango tree) which sheds ripe mangoes all over the ground after heavy monsoon. My grandmother and mother deskinned them and put them into a big Uruli (traditional shallow round vessel made of brass) with jaggery and spices. Hours of continuous stirring over an Adupu (woodfire) brings a heavenly aroma throughout our house. This delicacy will stay fresh for months.</dd></div>
+          <div><dt>Banana jam</dt><dd>Banana jam is a direct result of transforming the fruit into a long-lasting, nutritious and sweet conserve. Almost every plantation family’s pantry will have a big glass jar full of it.</dd></div>
+        </dl>
+        <div class="plates"><img src="assets/img/d-custard.webp" width="640" height="640" loading="lazy" alt="Painting of caramel custard, stewed mango and a jar of banana jam"></div>
+      </div>
+    </details>
 
-    <!-- Back to Top Button -->
-    <button id="back-to-top" class="back-to-top" aria-label="Back to top">
-        ↑
-    </button>
+    <p class="legacy">Today, though the Koakkis no longer preside over elaborate dish banquets, their legacy lingers in our kitchens and in memory. The flavours they perfected — born of tradition, cultural exchange, and patient craftsmanship — remain a quiet testament to a time when food was ritual, celebration, and heritage served on a banana leaf.</p>
+  </div>
+</section>
 
-    <script src="script.js"></script>
+<section id="gallery" class="gallery wrap">
+  <h2>Gallery</h2>
+  <div class="bento">
+    <a class="big" href="assets/img/n-veranda.webp"><img src="assets/img/n-veranda.webp" srcset="assets/img/n-veranda-s.webp 560w, assets/img/n-veranda.webp 1021w" sizes="(min-width:800px) 46vw, 92vw" width="1021" height="1362" loading="lazy" alt="The veranda and creeper-hung balcony in evening light"></a>
+    <a class="tall" href="assets/img/n-bedroom-blue.webp"><img src="assets/img/n-bedroom-blue.webp" srcset="assets/img/n-bedroom-blue-s.webp 560w, assets/img/n-bedroom-blue.webp 1200w" sizes="(min-width:800px) 23vw, 46vw" width="1200" height="1600" loading="lazy" alt="Bedroom with a double bed, blue cushions and a dressing table"></a>
+    <a class="tall" href="assets/img/n-bedroom-white.webp"><img src="assets/img/n-bedroom-white.webp" srcset="assets/img/n-bedroom-white-s.webp 560w, assets/img/n-bedroom-white.webp 1200w" sizes="(min-width:800px) 23vw, 46vw" width="1200" height="1600" loading="lazy" alt="Bedroom with white curtains, a double bed and a writing desk"></a>
+    <a class="tall" href="assets/img/n-living.webp"><img src="assets/img/n-living.webp" srcset="assets/img/n-living-s.webp 560w, assets/img/n-living.webp 1200w" sizes="(min-width:800px) 23vw, 46vw" width="1200" height="1600" loading="lazy" alt="Living room with patterned sofas, opening through an arch to the dining room"></a>
+    <a class="big" href="assets/img/n-dining.webp"><img src="assets/img/n-dining.webp" srcset="assets/img/n-dining-s.webp 560w, assets/img/n-dining.webp 1200w" sizes="(min-width:800px) 46vw, 92vw" width="1200" height="1600" loading="lazy" alt="Long dining table with a teal runner, doors open to the garden"></a>
+    <a class="tall" href="assets/img/n-balcony-view.webp"><img src="assets/img/n-balcony-view.webp" srcset="assets/img/n-balcony-view-s.webp 560w, assets/img/n-balcony-view.webp 1200w" sizes="(min-width:800px) 23vw, 46vw" width="1200" height="1600" loading="lazy" alt="View over the garden and gate to the green fields"></a>
+    <a class="tall" href="assets/img/n-garden-front.webp"><img src="assets/img/n-garden-front.webp" srcset="assets/img/n-garden-front-s.webp 560w, assets/img/n-garden-front.webp 1000w" sizes="(min-width:800px) 23vw, 46vw" width="1000" height="1500" loading="lazy" alt="Front of the house across the garden grasses"></a>
+    <a class="big" href="assets/img/g-field.webp"><img src="assets/img/g-field.webp" srcset="assets/img/g-field-s.webp 560w, assets/img/g-field.webp 1080w" sizes="(min-width:800px) 46vw, 92vw" width="1080" height="1080" loading="lazy" alt="Green paddy field with palms and hills"></a>
+    <a class="tall" href="assets/img/g-stairs.webp"><img src="assets/img/g-stairs-s.webp" width="560" height="996" loading="lazy" alt="Dining room from the timber staircase"></a>
+    <a class="tall" href="assets/img/g-drive.webp"><img src="assets/img/g-drive-s.webp" width="560" height="996" loading="lazy" alt="The drive leading out to the fields"></a>
+    <a class="big" href="assets/img/g-house.webp"><img src="assets/img/g-house.webp" srcset="assets/img/g-house-s.webp 560w, assets/img/g-house.webp 1080w" sizes="(min-width:800px) 46vw, 92vw" width="1080" height="1080" loading="lazy" alt="The house and its tiled front porch"></a>
+    <a class="tall" href="assets/img/g-table.webp"><img src="assets/img/g-table-s.webp" width="560" height="996" loading="lazy" alt="The long dining table"></a>
+    <a class="tall" href="assets/img/g-bedroom.webp"><img src="assets/img/g-bedroom-s.webp" width="560" height="840" loading="lazy" alt="Bedroom with high ceiling and garden window"></a>
+    <a class="tall" href="assets/img/g-stone.webp"><img src="assets/img/g-stone-s.webp" width="560" height="996" loading="lazy" alt="Grinding stone and planters on gravel"></a>
+    <a class="tall" href="assets/img/g-fruit.webp"><img src="assets/img/g-fruit-s.webp" width="560" height="840" loading="lazy" alt="Pomegranates on the dining table"></a>
+    <a href="assets/img/g-garden.webp"><img src="assets/img/g-garden-s.webp" width="560" height="560" loading="lazy" alt="Ornamental grasses in front of the house"></a>
+    <a href="assets/img/g-dining.webp"><img src="assets/img/g-dining-s.webp" width="560" height="560" loading="lazy" alt="Dining room opening on to the garden"></a>
+    <a href="assets/img/g-garden-tall.webp"><img src="assets/img/g-garden-tall-s.webp" width="560" height="996" loading="lazy" alt="The house seen across the garden grasses"></a>
+    <a class="wide" href="assets/img/house.webp"><img src="assets/img/house.webp" srcset="assets/img/house-s.webp 560w, assets/img/house.webp 1200w" sizes="(min-width:800px) 46vw, 92vw" width="1200" height="800" loading="lazy" alt="The house: white walls, tiled porch and creeper-hung balcony"></a>
+    <a href="assets/img/dining-doors.webp"><img src="assets/img/dining-doors-s.webp" width="560" height="840" loading="lazy" alt="Dining room framed by open timber doors"></a>
+  </div>
+</section>
+
+<dialog class="lightbox" aria-label="Photo viewer">
+  <img alt="">
+  <p></p>
+  <button data-lb="-1" aria-label="Previous photo">←</button>
+  <button data-lb="1" aria-label="Next photo">→</button>
+  <button data-lb="0" autofocus>Close</button>
+</dialog>
+
+<section id="places" class="places">
+  <div class="wrap places-grid">
+    <div class="places-side">
+      <h2>Places <em>to visit</em></h2>
+      <figure><img src="assets/img/synagogue.webp" srcset="assets/img/synagogue-s.webp 560w, assets/img/synagogue.webp 1141w" sizes="(min-width:900px) 38vw, 92vw" width="1141" height="864" loading="lazy" alt="Timber gallery and staircase inside the synagogue"><figcaption>Inside the Jewish synagogue</figcaption></figure>
+    </div>
+    <dl>
+      <div><dt>Kottappuram Fort</dt><dd>Built by Portuguese in 1523 CE, also known as Cranganore Fort or Kodungallur Fort. The existing remains were the contribution of Portuguese and Dutch.</dd></div>
+      <div><dt>Kottapuram Market</dt><dd>It is one of Kerala’s oldest marketplaces. It is a replica of a rural market and would wake up at 3am and shut down at 3pm. If you observe keenly, you will see traces of Dutch and Portuguese influences.</dd></div>
+      <div><dt>Jewish Synagogue and Cemetery</dt><dd>It was built in 1930 by the Malabar Jews and is a standing example of the syncretic religious history of Kerala. The synagogue comes with a cemetery.</dd></div>
+      <div><dt>Cheraman Juma Masjid</dt><dd>It is the first mosque built in India during 629 AD. The mosque is known for an ancient lamp that is said to have been burning since its construction.</dd></div>
+      <div><dt>Dutch Bungalow at Thiruvanchikulam</dt><dd>This beautiful canal house called the Dutch Bungalow, situated on the Connolly Canal banks near the Thiruvanchikulam Temple, is a clear example of Dutch architectural influence.</dd></div>
+      <div><dt>Parur Synagogue</dt><dd>Located on Jewish Street in North Paravur, it is the largest and most complete of the Jewish synagogues in Kerala.</dd></div>
+      <div><dt>Azhikode Marthoma Church</dt><dd>Saint Thomas the Apostle of Christ arrived in Kodungallur on 21st November. This church is the first of the seven churches Saint Thomas established in Kerala.</dd></div>
+      <div><dt>Gothuruth, the isles of Chavittunadakam</dt><dd>Chavittunadakam is a Latin Christian dance-drama rooted in Gothuruth — visually similar to European opera and historically supported by European missionaries.</dd></div>
+      <div><dt>Paliam Palace and Nalukettu</dt><dd>Paliam Palace and Nalukettu are the traditional residences of the Paliath Achans. The architectural style is a hybrid of Kerala and Dutch influence.</dd></div>
+      <div><dt>Chendamangalam Synagogue</dt><dd>It is one of the oldest synagogues in the Commonwealth. It is established around 1100 CE.</dd></div>
+      <div><dt>Kottayil Kovillagom Holy Cross Church</dt><dd>Established by Jesuit priests in 1577 CE. It is believed Saint Francis Xavier lived in the old church building.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="contact" class="contact wrap">
+  <div>
+    <h2>Book <em>your stay</em></h2>
+    <form action="mailto:talesofmala@gmail.com" method="post" enctype="text/plain">
+      <label>Name<input name="name" autocomplete="name" required></label>
+      <label>Email<input type="email" name="email" autocomplete="email" required></label>
+      <label>Phone <small>optional</small><input type="tel" name="phone" autocomplete="tel"></label>
+      <div class="two">
+        <label>Check-in<input type="date" name="checkin"></label>
+        <label>Check-out<input type="date" name="checkout"></label>
+      </div>
+      <label>Message<textarea name="message" rows="4" required></textarea></label>
+      <button class="btn btn-gold">Write the email</button>
+      <p class="form-note" role="status">This opens your email app with the message filled in.</p>
+    </form>
+  </div>
+  <div class="reach">
+    <h3>Call or write</h3>
+    <p class="phones"><a href="tel:+919961222000">+91 99612 22000</a><a href="tel:+919946990012">+91 99469 90012</a></p>
+    <p><a href="mailto:talesofmala@gmail.com">talesofmala@gmail.com</a></p>
+    <h3>Getting here</h3>
+    <p>Kavanad Road, Mala, Kerala</p>
+    <dl class="dist">
+      <div><dt>Chalakudy (NH 544)</dt><dd>14 km</dd></div>
+      <div><dt>Cochin Airport</dt><dd>24 km</dd></div>
+      <div><dt>Fort Kochi</dt><dd>43 km</dd></div>
+      <div><dt>Aluva Railway</dt><dd>57 km</dd></div>
+    </dl>
+    <div class="map" data-map="https://www.google.com/maps?q=Kavanad+Road,+Mala,+Kerala&amp;output=embed">
+      <a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&amp;query=Kavanad+Road,+Mala,+Kerala" target="_blank" rel="noopener">Show the map</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p>Experience authentic Kerala living in our traditional homestay.</p>
+    <ul>
+      <li><a href="#experiences">Experiences</a></li>
+      <li><a href="#lunch">Lunch at Mala</a></li>
+      <li><a href="#places">Places to visit</a></li>
+    </ul>
+    <ul>
+      <li><a href="assets/docs/tales-of-mala-itinerary.pdf" target="_blank" rel="noopener">Itinerary (PDF)</a></li>
+      <li><a href="assets/docs/lunch-at-mala.pdf" target="_blank" rel="noopener">Lunch at Mala (PDF)</a></li>
+      <li><a href="#home">Back to top</a></li>
+    </ul>
+  </div>
+  <p class="foot-mark" aria-hidden="true">Tales of Mala</p>
+  <p class="wrap foot-legal">&copy; 2026 Tales of Mala. All rights reserved.</p>
+</footer>
 </body>
 </html>
